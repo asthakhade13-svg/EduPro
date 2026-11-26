@@ -1,12 +1,20 @@
 # EduPro – Predictive Modeling for Course Demand and Revenue Forecasting
 
+**Live Dashboard:** https://edupro-gyczqihhjgefxva4t9mfwx.streamlit.app/
+
+## Deliverables
+
+- **Live Streamlit Web App:** [https://edupro-gyczqihhjgefxva4t9mfwx.streamlit.app/](https://edupro-gyczqihhjgefxva4t9mfwx.streamlit.app/)
+- **Research Paper (EDA, Insights, Recommendations):** `Research_Paper_EduPro.md`
+- **Executive Summary for Government Stakeholders (City of Toronto PFR):** `Executive_Summary_Toronto_PFR.md`
+
 ## Project structure
 
-- `data/EduPro_Dataset.xlsx` – input Excel workbook (not included).
+- `data/EduPro_Dataset.xlsx` – input Excel workbook.
 - `components/` – data loading, preparation, feature engineering, preprocessing,
   model training, evaluation and feature importance.
 - `main.py` – trains enrollment and revenue regression models.
-- `app.py` – Streamlit dashboard.
+- `app.py` – Streamlit dashboard (Overview, Future Course Attractiveness, Course Demand Prediction, Revenue Forecast, Feature Importance, Category Comparison, User Demographics, Model Evaluation).
 - `models/` – generated model and evaluation files.
 
 ## Expected Excel workbook
