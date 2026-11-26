@@ -1,0 +1,2 @@
+Teacher_Rating_Score
+Past_Average_Revenue
